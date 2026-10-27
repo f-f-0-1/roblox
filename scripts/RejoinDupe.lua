@@ -1,3 +1,4 @@
+-- I will not be finishing this script as of 10/26/2026. If anyone wants to take their own shot at completing this, you have a pretty good base, i still dont know why it doesnt work, but i didn't really investigate either.
 -- WARNING! THIS SCRIPT IS CURRENTLY INCOMPLETE! IF YOU SEE THIS RIGHT NOW THEN THE SCRIPT IS NOT FINISHED AND WILL NOT WORK PROPERLY.
 
 -- FF01's Rejoin Tool Dupe
